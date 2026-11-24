@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/Open%20to-Learning-orange?style=for-the-badge"/>
 </p>
 
-Desenvolvedor em transição para Back-end, estudando JavaScript, TypeScript, Node.js, Express.js e PostgreSQL. Gosto de transformar problemas em soluções através de aplicações web, APIs REST e projetos práticos que reforçam minha evolução como desenvolvedor.
+Desenvolvedor em transição para Full-Stack (foco em Back-end), estudando JavaScript, TypeScript, Node.js, Express.js e PostgreSQL. Gosto de transformar problemas em soluções através de aplicações web, APIs REST e projetos práticos que reforçam minha evolução como desenvolvedor.
 
 ---
 
