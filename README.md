@@ -1,26 +1,30 @@
-# Olá, eu sou o Lucas Bruno (`Brrn91`)
+# Lucas Bruno · Desenvolvedor Full Stack Jr (foco em Back-end)
 
-Desenvolvedor Back-end focado na construção de APIs REST, serviços web e modelagem de dados relacionais com **Node.js**, **TypeScript** e **PostgreSQL**, com base também em **HTML/CSS**, **JavaScript** e **Express.js** para aplicações web completas.
+APIs REST em **Node.js + TypeScript + PostgreSQL**, com interface web quando o produto pede.
+Gosto de sistemas com regra de negócio de verdade: agendamento, disponibilidade, autenticação e permissões.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/brrn91)
-[![GitHub](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)](https://github.com/Brrn91)
+📍 Joinville, SC · 🟢 Aberto a vagas de Desenvolvedor Full Stack Jr
+📫 [LinkedIn](https://linkedin.com/in/brrn91) · [Portfólio](https://brrn91.vercel.app) · [E-mail](lmafra.dev@gmail.com
+)
 
----
+## Projetos em destaque
 
-## 🛠️ Stack Principal
+| Projeto | O que resolve | Stack | Links |
+|---|---|---|---|
+| **medclinic-api** | API de gestão de clínica: JWT, RBAC (Administrador/Atendente), consultas, relatórios | Node, TypeScript, PostgreSQL, Swagger, Winston | [Código](https://github.com/Brrn91/medclinic-api) |
+| **bookstore-manager-cli** | Sistema de terminal (CLI) para gerenciamento de livraria. | Node, TypeScript, PostgreSQL | [Código](https://github.com/Brrn91/bookstore-manager-cli) |
 
-- **Linguagens & Runtime:** TypeScript, JavaScript (ES6+), Node.js
-- **Back-end & Dados:** Express.js, PostgreSQL, APIs REST
-- **Web & Ferramentas:** HTML5, CSS3, Git, GitHub, Postman
+## Como eu trabalho
 
----
+- **Testes de integração contra PostgreSQL real** (transação + rollback), não só mocks.
+- **GitFlow, commits semânticos e PRs**, mesmo em projeto solo.
+- **TypeScript `strict`** e validação de variáveis de ambiente na inicialização.
 
-## 🎯 Próximos Passos Técnicos
+## Stack
 
-- **CI/CD:** Automação de lint, build e testes com GitHub Actions.
-- **Qualidade e Confiabilidade:** Testes unitários e de integração em APIs.
-- **Infraestrutura e Dados:** Conteinerização e evolução de consultas/migrações no PostgreSQL.
+**Back-end:** Node.js, TypeScript, Express, APIs REST, JWT
+**Dados:** PostgreSQL, SQL
+**Front-end:** HTML, CSS, JavaScript, Tailwind
+**Ferramentas:** Git/GitHub, Jest, Postman, Swagger
 
----
-
-> "Escrever código é apenas o começo; resolver problemas é o verdadeiro objetivo."
+*Estudando agora: Docker e GitHub Actions.*
