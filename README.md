@@ -27,4 +27,4 @@ Gosto de sistemas com regra de negócio de verdade: agendamento, disponibilidade
 **Front-end:** HTML, CSS, JavaScript, Tailwind
 **Ferramentas:** Git/GitHub, Jest, Postman, Swagger
 
-*Estudando agora: Docker e GitHub Actions.*
+*Estudando agora: Docker e Java.*
