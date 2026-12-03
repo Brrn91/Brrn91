@@ -1,7 +1,6 @@
 # Lucas Bruno · Desenvolvedor Back-end Jr
 
-APIs REST em **Node.js + TypeScript + PostgreSQL**, com interface web quando o produto pede.
-Gosto de sistemas com regra de negócio de verdade: agendamento, disponibilidade, autenticação e permissões.
+Construo **APIs REST em Node.js, TypeScript e PostgreSQL**, com foco em regras de negócio reais: agendamento, disponibilidade, autenticação e controle de permissões.
 
 📍 Joinville, SC · 🟢 Aberto a vagas de Desenvolvedor Back-end Jr
 📫 [LinkedIn](https://linkedin.com/in/brrn91) · [Portfólio](https://brrn91.vercel.app) · [E-mail](lmafra.dev@gmail.com
@@ -17,14 +16,15 @@ Gosto de sistemas com regra de negócio de verdade: agendamento, disponibilidade
 ## Como eu trabalho
 
 - **Testes de integração contra PostgreSQL real** (transação + rollback), não só mocks.
+- **TypeScript `strict`**, com validação de variáveis de ambiente na inicialização.
 - **GitFlow, commits semânticos e PRs**, mesmo em projeto solo.
-- **TypeScript `strict`** e validação de variáveis de ambiente na inicialização.
 
 ## Stack
 
 **Back-end:** Node.js, TypeScript, Express, APIs REST, JWT
 **Dados:** PostgreSQL, SQL
-**Front-end:** HTML, CSS, JavaScript, Tailwind
-**Ferramentas:** Git/GitHub, Jest, Postman, Swagger
+**Qualidade:** Jest, Postman, Swagger/OpenAPI
+**Ferramentas:** Git/GitHub, Railway
+**Front-end (básico):** HTML, CSS, JavaScript, Tailwind, para consumir minhas próprias APIs
 
 *Estudando agora: Docker e Java.*
