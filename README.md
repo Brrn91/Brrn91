@@ -1,9 +1,9 @@
-# Lucas Bruno · Desenvolvedor Full Stack Jr (foco em Back-end)
+# Lucas Bruno · Desenvolvedor Back-end Jr
 
 APIs REST em **Node.js + TypeScript + PostgreSQL**, com interface web quando o produto pede.
 Gosto de sistemas com regra de negócio de verdade: agendamento, disponibilidade, autenticação e permissões.
 
-📍 Joinville, SC · 🟢 Aberto a vagas de Desenvolvedor Full Stack Jr
+📍 Joinville, SC · 🟢 Aberto a vagas de Desenvolvedor Back-end Jr
 📫 [LinkedIn](https://linkedin.com/in/brrn91) · [Portfólio](https://brrn91.vercel.app) · [E-mail](lmafra.dev@gmail.com
 )
 
