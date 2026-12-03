@@ -4,7 +4,6 @@ Construo **APIs REST em Node.js, TypeScript e PostgreSQL**, com foco em regras d
 
 📍 Joinville, SC · 🟢 Aberto a vagas de Desenvolvedor Back-end Jr
 📫 [LinkedIn](https://linkedin.com/in/brrn91) · [Portfólio](https://brrn91.vercel.app) · [E-mail](lmafra.dev@gmail.com
-)
 
 ## Projetos em destaque
 
@@ -27,4 +26,4 @@ Construo **APIs REST em Node.js, TypeScript e PostgreSQL**, com foco em regras d
 **Ferramentas:** Git/GitHub, Railway
 **Front-end (básico):** HTML, CSS, JavaScript, Tailwind, para consumir minhas próprias APIs
 
-*Estudando agora: Docker e Java.*
+*Estudando agora: Docker e GitHub Actions.*
