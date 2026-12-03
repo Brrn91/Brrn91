@@ -3,7 +3,7 @@
 Construo **APIs REST em Node.js, TypeScript e PostgreSQL**, com foco em regras de negócio reais: agendamento, disponibilidade, autenticação e controle de permissões.
 
 📍 Joinville, SC · 🟢 Aberto a vagas de Desenvolvedor Back-end Jr
-📫 [LinkedIn](https://linkedin.com/in/brrn91) · [Portfólio](https://brrn91.vercel.app) · [E-mail](lmafra.dev@gmail.com
+📫 [LinkedIn](https://linkedin.com/in/brrn91) · [Portfólio](https://brrn91.vercel.app) · [E-mail](lmafra.dev@gmail.com)
 
 ## Projetos em destaque
 
